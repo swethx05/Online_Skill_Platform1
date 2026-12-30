@@ -1,0 +1,6 @@
+{
+  "name": "SkillNova – Online Skill Assessment Platform",
+  "description": "Full-stack online skill assessment platform for college students with MCQ exams, multi-language coding challenges, server-side scoring, and Gemini AI performance analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

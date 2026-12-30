@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy-950: #070E24;
+  --color-navy-900: #0B1536;
+  --color-navy-800: #13224E;
+  --color-navy-700: #1E326D;
+  --color-navy-600: #2C4691;
+  --color-violet-brand: #6D28D9;
+  --color-violet-deep: #5B21B6;
+  --color-violet-soft: #EDE9FE;
+  --color-surface: #F6F8FC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-navy-900);
+  }
+
+  button,
+  [role="button"],
+  select,
+  a {
+    cursor: pointer;
+  }
+}
+
+.font-numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #070E24 0%, #0F1D47 58%, #3B1D8F 100%);
+}
+
+.subtle-card-glow {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F9FAFE 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
